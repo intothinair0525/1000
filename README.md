@@ -43,3 +43,5 @@ python -m harbor_portal.publish_gate docs/policies
 
 - 모든 PR 본문에 `Fixes MSA-XX`를 포함해 Linear 이슈 상태를 자동 전환합니다.
 - 매일 종료 30분 전(18:00) Linear `ms-ai-en` 프로젝트 Status Update에 `오늘 완료 / 블로커 / 내일 계획` 3줄을 기록합니다.
+
+Git Branch 실습 중입니다.
