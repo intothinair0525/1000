@@ -1,0 +1,18 @@
+
+name: My First Workflow
+
+on:
+  push:
+    branches:
+      - practice-branch
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say Hello
+        run: echo "Hello GitHub Actions!"
+
+      - name: Show Message
+        run: echo "My first automated workflow!"
